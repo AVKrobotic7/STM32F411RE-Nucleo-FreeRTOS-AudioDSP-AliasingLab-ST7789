@@ -1,0 +1,2 @@
+# STM32F411RE-Nucleo-FreeRTOS-AudioDSP-AliasingLab-ST7789
+Real-time FreeRTOS audio DSP research lab on STM32F411RE Nucleo (MB1136) exploring ADC digitization (MAX4466), I2S Class-D playback (MAX98357A), aliasing/quantization distortion (~2 kHz), 8 selectable DSP/time-stretch effects, 96KB RAM voice recorder, and a 5-band Goertzel spectrum analyzer on a 240x320 ST7789V (GMT024-08) Bit-Bang SPI TFT.
