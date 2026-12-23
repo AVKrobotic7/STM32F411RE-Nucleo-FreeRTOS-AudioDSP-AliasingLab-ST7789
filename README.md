@@ -124,11 +124,12 @@ When decimating and time-stretching `44.117 kHz` audio in limited SRAM, periodic
 7. Sixfold Duplication I2S (FX7): Repeats each sample 6 times (6× slow-down stretching 1 s into 6 s).
 8. Linear Interpolation Smoother (FX8): Linearly interpolates intermediate points between adjacent buffer samples (current + (next - current) * step / repeat_target), acting as a hardware-like low-pass anti-aliasing filter.
 
-👨‍💻 Author & Platform
+## 👨‍💻 Author & Platform
 
-• Author: AVKrobotics 
-• Location: Kyiv, Ukraine
-• Target Hardware: STMicroelectronics NUCLEO-F411RE (MB1136) (STM32F411RET6, 96 MHz Cortex-M4F) + GMT024-08 (ST7789V 240×320 TFT) + MAX4466 + MAX98357A (31 Ω load)
-• IDE & Toolchain: STM32CubeIDE / STM32CubeMX (arm-none-eabi-gcc, FreeRTOS CMSIS-RTOS v2)
-• Release Date: December 23, 2026
+* **Author:** AVKrobotics 
+* **Location:** Kyiv, Ukraine
+* **Hardware Platform:** STMicroelectronics **NUCLEO-F411RE (MB1136) **(STM32F411RET6, 96 MHz Cortex-M4F) + **GMT024-08 (ST7789V 240×320 TFT) + **MAX4466 + **MAX98357A (31 Ω load)
+* **IDE & Toolchain:** STM32CubeIDE / STM32CubeMX (`arm-none-eabi-gcc`, FreeRTOS CMSIS-RTOS v2)
+* **Release Date:** December 23, 2026
+
 
