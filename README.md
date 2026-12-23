@@ -17,10 +17,9 @@ The project investigates analog-to-digital sound capture from an electret microp
 
 ### GMT024-08-SPI (`ST7789V`) Display, Datasheets & Wiring
 
-| GMT024-08-SPI `240×320` TFT | ST7789V Datasheet & Pinout 1 | ST7789V Datasheet & Pinout 2 | Wiring Reference Schematic |
-| :---: | :---: | :---: | :---: |
-| ![GMT024-08 Display](docs/display.jpg) | ![Datasheet 1](docs/display2.jpg) | ![Datasheet 2](docs/display3.jpg) | ![Wiring Schematic](docs/STM8S_2_5_digit_2L.jpg) |
-
+| GMT024-08-SPI `240×320` TFT | ST7789V Datasheet & Pinout 1 | 
+| :---: | :---: | 
+| ![GMT024-08 Display](docs/display.jpg) | ![Datasheet 2](docs/display3.jpg) | 
 ### Assembled Nucleo-F411RE Board & 4 FreeRTOS Screens
 
 | Nucleo-F411RE (`MB1136`) Prototype | Screen 1: FX Menu (`1..8`) | Screen 2: Live VU-Meter | Screen 3: RAM Rec / Play | Screen 4: 5-Band Spectrum |
