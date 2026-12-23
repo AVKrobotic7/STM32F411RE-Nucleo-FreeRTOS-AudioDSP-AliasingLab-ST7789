@@ -128,7 +128,7 @@ When decimating and time-stretching `44.117 kHz` audio in limited SRAM, periodic
 
 * **Author:** AVKrobotics 
 * **Location:** Kyiv, Ukraine
-* **Hardware Platform:** STMicroelectronics **NUCLEO-F411RE (MB1136) **(STM32F411RET6, 96 MHz Cortex-M4F) + **GMT024-08 (ST7789V 240×320 TFT) + **MAX4466 + **MAX98357A (31 Ω load)
+* **Hardware Platform:** STMicroelectronics **NUCLEO-F411RE (MB1136)** **(STM32F411RET6, 96 MHz Cortex-M4F)** + **GMT024-08 (ST7789V 240×320 TFT)** + **MAX4466** + **MAX98357A** (31 Ω load)
 * **IDE & Toolchain:** STM32CubeIDE / STM32CubeMX (`arm-none-eabi-gcc`, FreeRTOS CMSIS-RTOS v2)
 * **Release Date:** December 23, 2026
 
