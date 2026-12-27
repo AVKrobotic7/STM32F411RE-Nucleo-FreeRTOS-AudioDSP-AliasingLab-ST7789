@@ -177,7 +177,8 @@ STM32F411RE-Nucleo-FreeRTOS-AudioDSP-AliasingLab-ST7789/
    * `Half-Duplex Master TX`, `Standard = Philips`, `Data Format = 16-bit`, `AudioFreq = 44 kHz`, `CPOL = High`, `DMA1_Stream4` Circular Half-Word.
 4. **Middleware (`FREERTOS` CMSIS-RTOS v2):**
    * `vMicTask` (`osPriorityHigh`, `2 KB` stack), `vAudioFilter` (`osPriorityAboveNormal`, `2 KB` stack), and `vDisplayTask` (`osPriorityNormal`, `2 KB` stack) communicating via `displayQueueHandle`.
-   **Variant2:** 
+   * 
+    **Variant2:** 
 5. **Sample-Rate Synchronization (`TIM3` → `ADC1` @ `44.117 kHz`):**
    * `TIM3` (`APB1` timer clock = `48 MHz`): `Prescaler = 0`, `Counter Period (ARR) = 1087`, `Trigger Event Selection (TRGO) = Update Event` → exact **`44,117.6 Hz`** (`48,000,000 / 1088`), matching the `I2S2` (`44.117 kHz`) playback rate 1:1 with zero pitch/tempo drift.
    * `ADC1`: `Continuous Conversion Mode = Disabled`, `External Trigger = Timer 3 Trigger Out event (Rising Edge)`.
